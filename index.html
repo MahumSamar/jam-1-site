@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mellow — Preserves</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <div class="color-wipe" id="color-wipe" aria-hidden="true" hidden></div>
+  <div class="travel-jar-stage" id="travel-jar-stage" aria-hidden="true"></div>
+  <div class="site-shell" id="site-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Mellow home">MELLOW<span>®</span></a>
+      <button class="cart-button" id="cart-button" type="button" aria-label="Cart, 0 items">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Zm4 0V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+        <span id="cart-count">0</span>
+      </button>
+    </header>
+    <main id="top">
+      <section class="hero" aria-label="Choose a preserve">
+        <div class="hero-display">
+          <h1 class="backdrop-title" aria-live="polite"><span id="backdrop-flavor">STRAWBERRY</span><span>PRESERVE</span></h1>
+          <div class="ambient-ring"></div>
+          <div class="fruit fruit-whole" aria-hidden="true"></div>
+          <div class="fruit fruit-cut" aria-hidden="true"></div>
+          <div class="fruit fruit-cluster" aria-hidden="true"></div>
+          <div class="fruit fruit-blur" aria-hidden="true"></div>
+          <div class="jar-stage" id="jar-stage" role="img" aria-label="Three jam jars; Strawberry selected in the center"></div>
+          <div class="stage-fallback" id="stage-fallback" hidden>3D product preview unavailable.</div>
+        </div>
+        <div class="hero-bottom">
+          <div class="carousel-controls">
+            <button type="button" id="prev" aria-label="Previous flavor">←</button>
+            <button class="add-button" id="add-button" type="button" aria-label="Add Strawberry Preserve to cart">Add to Cart</button>
+            <button type="button" id="next" aria-label="Next flavor">→</button>
+          </div>
+        </div>
+      </section>
+      <div class="journey" id="journey">
+        <div class="story-visual" aria-hidden="true"><div class="story-jar-stage" id="story-jar-stage"></div></div>
+        <section class="chapter nutrition-section" id="nutrition" aria-labelledby="nutrition-heading">
+          <div class="chapter-copy nutrition-copy">
+            <p class="eyebrow">A closer look <span>01 / 02</span></p>
+            <h2 id="nutrition-heading">The little<br>details.</h2>
+            <p class="chapter-intro">A peek behind <span class="selected-flavor">Strawberry</span> Preserve.</p>
+          </div>
+          <div class="nutrition-values" aria-label="Sample nutrition values">
+            <p class="eyebrow">Nutrition preview</p>
+            <div class="nutrition-panel-head"><strong id="nutrition-flavor">Strawberry Preserve</strong><span>Per 20 g serving</span></div>
+            <dl><div><dt>Energy</dt><dd id="nutrition-energy">48 kcal</dd></div><div><dt>Carbohydrate</dt><dd id="nutrition-carbs">12 g</dd></div><div><dt>of which sugars</dt><dd id="nutrition-sugar">11 g</dd></div></dl>
+            <p class="sample-note">Fictional sample values for this design concept. Product data to be confirmed.</p>
+          </div>
+          <span class="chapter-index" aria-hidden="true">01</span>
+        </section>
+        <section class="chapter story-section" id="story" aria-labelledby="story-heading">
+          <div class="chapter-copy story-left"><p class="eyebrow">The Mellow way <span>02 / 02</span></p><h2 id="story-heading">A spoonful<br>of pause.</h2><p class="chapter-intro">For slow mornings, afternoon breaks, and the moments in between.</p></div>
+          <div class="chapter-copy story-right"><p class="story-mark">✳</p><p>Choose the flavor that feels like your moment. <span class="selected-flavor">Strawberry</span> is in the spotlight right now.</p><a href="#range" class="text-link">Explore the full range <span aria-hidden="true">↗</span></a></div>
+          <span class="chapter-index" aria-hidden="true">02</span>
+        </section>
+      </div>
+      <section class="range-section" id="range" aria-labelledby="range-heading">
+        <div class="range-heading-row"><div><p class="eyebrow">The full collection</p><h2 id="range-heading">Find your<br>flavor.</h2></div><p>Six little reasons to slow down. Pick one to bring it into focus.</p></div>
+        <div class="flavor-grid" id="flavor-grid"></div>
+        <div class="final-cta"><p class="eyebrow">One more spoonful?</p><h2>Make a little<br>room for Mellow.</h2><a class="final-link" href="#top">Choose a flavor <span aria-hidden="true">↑</span></a></div>
+      </section>
+    </main>
+    <footer class="site-footer"><span>MELLOW®</span><span>A fictional preserve concept</span><a href="#top">Back to top ↑</a></footer>
+    <aside class="cart-popover" id="cart-popover" aria-live="polite" hidden><strong>Added to demo cart</strong><span id="cart-message"></span></aside>
+  </div>
+</body>
+</html>
